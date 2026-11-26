@@ -1,0 +1,24 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff
+        args: [--fix]
+  - repo: https://github.com/psf/black-pre-commit-mirror
+    rev: 26.10.1
+    hooks:
+      - id: black
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-yaml
+      - id: check-added-large-files
+  - repo: local
+    hooks:
+      - id: block-env-files
+        name: block .env files
+        entry: python -c "import sys; bad=[p for p in sys.argv[1:] if p.replace(chr(92), '/').rsplit('/', 1)[-1] == '.env']; raise SystemExit('Refusing to commit .env file(s) ' + ', '.join(bad) if bad else 0)"
+        language: system
+        pass_filenames: true
