@@ -1,7 +1,8 @@
+// src/features/landing/hooks/useInView.ts
 import { useEffect, useRef, useState } from 'react';
 
 export function useInView() {
-  const ref = useRef<HTMLElement | null>(null);
+  const ref = useRef<HTMLDivElement | null>(null);
   const [isInView, setIsInView] = useState(false);
   const [observerReady, setObserverReady] = useState(false);
 
@@ -12,14 +13,15 @@ export function useInView() {
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (!element || typeof IntersectionObserver === 'undefined' || reducedMotion) {
+      setObserverReady(false);
+      setIsInView(true);
       return;
     }
 
+    setObserverReady(true);
+
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries.length > 0) {
-          setObserverReady(true);
-        }
         if (entries.some((entry) => entry.isIntersecting)) {
           setIsInView(true);
           observer.disconnect();

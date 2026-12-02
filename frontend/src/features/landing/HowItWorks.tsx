@@ -1,16 +1,15 @@
+// src/features/landing/HowItWorks.tsx
 import Box from '@mui/material/Box';
-import Step from '@mui/material/Step';
-import StepLabel from '@mui/material/StepLabel';
-import Stepper from '@mui/material/Stepper';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
-import { useMediaQuery, useTheme } from '@mui/material';
-import type { StepIconProps } from '@mui/material/StepIcon';
 import CompareArrowsOutlined from '@mui/icons-material/CompareArrowsOutlined';
 import InsightsOutlined from '@mui/icons-material/InsightsOutlined';
 import ManageSearchOutlined from '@mui/icons-material/ManageSearchOutlined';
 import UploadFileOutlined from '@mui/icons-material/UploadFileOutlined';
 
-import { landingMotionTokens, layoutTokens } from '@/app/theme';
+import { landingMotionTokens, landingPalette, layoutTokens } from '@/app/theme';
 import { fr } from '@/i18n/fr';
 
 import { LandingSection } from './LandingSection';
@@ -23,64 +22,77 @@ const stepIcons = [
   InsightsOutlined,
 ] as const;
 
-function LandingStepIcon({ className, icon }: StepIconProps) {
-  const stepNumber = Number(icon);
-  const Icon = stepIcons[stepNumber - 1];
-  if (!Icon) return null;
-
-  return (
-    <Reveal className={className} delayMs={(stepNumber - 1) * landingMotionTokens.stepStaggerMs}>
-      <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-        <Box
-          sx={{
-            width: layoutTokens.landingVisual.iconCircleSize,
-            height: layoutTokens.landingVisual.iconCircleSize,
-            display: 'grid',
-            placeItems: 'center',
-            border: 1,
-            borderColor: 'primary.main',
-            borderRadius: '50%',
-          }}
-        >
-          <Icon aria-hidden="true" color="primary" fontSize="small" />
-        </Box>
-        <Typography variant="body2">{stepNumber}</Typography>
-      </Box>
-    </Reveal>
-  );
-}
-
 export function HowItWorks() {
-  const theme = useTheme();
-  const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
-
   return (
-    <LandingSection id="comment-ca-marche" title={fr.landing.howItWorks.title}>
-      <Stepper
-        activeStep={-1}
-        orientation={isDesktop ? 'horizontal' : 'vertical'}
-        alternativeLabel={isDesktop}
+    <LandingSection id="comment-ca-marche" title={fr.landing.howItWorks.title} tinted>
+      <Box
+        sx={{
+          display: 'grid',
+          gridTemplateColumns: {
+            xs: '1fr',
+            sm: 'repeat(2, minmax(0, 1fr))',
+            md: 'repeat(4, minmax(0, 1fr))',
+          },
+          gap: 2.5,
+        }}
       >
-        {fr.landing.howItWorks.steps.map((step, index) => (
-          <Step key={step.title}>
-            <StepLabel icon={index + 1} StepIconComponent={LandingStepIcon}>
-              {step.title}
-            </StepLabel>
-            <Box
-              sx={{
-                mt: 1,
-                ml: { xs: 9, md: 0 },
-                textAlign: { xs: 'left', md: 'center' },
-                px: { xs: 0, md: 1 },
-              }}
+        {fr.landing.howItWorks.steps.map((step, index) => {
+          const Icon = stepIcons[index] ?? InsightsOutlined;
+          return (
+            <Reveal
+              key={step.title}
+              delayMs={index * landingMotionTokens.stepStaggerMs}
+              hoverCard
             >
-              <Typography variant="body2" color="text.secondary">
-                {step.description}
-              </Typography>
-            </Box>
-          </Step>
-        ))}
-      </Stepper>
+              <Card variant="outlined" data-landing-card="true" sx={{ height: '100%' }}>
+                <CardContent sx={{ p: 3 }}>
+                  <Stack spacing={2}>
+                    <Stack direction="row" alignItems="center" justifyContent="space-between">
+                      <Box
+                        sx={{
+                          width: layoutTokens.landingVisual.iconCircleSize,
+                          height: layoutTokens.landingVisual.iconCircleSize,
+                          borderRadius: 2.5,
+                          background: `linear-gradient(135deg, ${landingPalette.primarySoft} 0%, ${landingPalette.tealSoft} 100%)`,
+                          border: 1,
+                          borderColor: landingPalette.primaryBorder,
+                          color: landingPalette.primaryVibrant,
+                          display: 'grid',
+                          placeItems: 'center',
+                        }}
+                      >
+                        <Icon aria-hidden="true" fontSize="small" />
+                      </Box>
+                      <Typography
+                        variant="caption"
+                        sx={{
+                          px: 1.25,
+                          py: 0.4,
+                          borderRadius: 99,
+                          fontWeight: 700,
+                          bgcolor: landingPalette.primarySoft,
+                          color: landingPalette.primary,
+                        }}
+                      >
+                        0{index + 1}
+                      </Typography>
+                    </Stack>
+
+                    <Box>
+                      <Typography variant="h6" component="h3" sx={{ fontSize: '1.05rem', mb: 0.75 }}>
+                        {step.title}
+                      </Typography>
+                      <Typography variant="body2" color="text.secondary">
+                        {step.description}
+                      </Typography>
+                    </Box>
+                  </Stack>
+                </CardContent>
+              </Card>
+            </Reveal>
+          );
+        })}
+      </Box>
     </LandingSection>
   );
 }

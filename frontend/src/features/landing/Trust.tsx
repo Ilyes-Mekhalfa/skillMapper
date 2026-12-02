@@ -1,3 +1,4 @@
+// src/features/landing/Trust.tsx
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import AccountBalanceOutlined from '@mui/icons-material/AccountBalanceOutlined';
@@ -6,7 +7,7 @@ import FindInPageOutlined from '@mui/icons-material/FindInPageOutlined';
 import LightbulbOutlined from '@mui/icons-material/LightbulbOutlined';
 import LockOutlined from '@mui/icons-material/LockOutlined';
 
-import { landingMotionTokens } from '@/app/theme';
+import { landingMotionTokens, landingPalette } from '@/app/theme';
 import { fr } from '@/i18n/fr';
 
 import { LandingSection } from './LandingSection';
@@ -37,8 +38,32 @@ export function Trust() {
         {trustPoints.map(({ text, Icon }, index) => (
           <Box component="li" key={text}>
             <Reveal delayMs={index * landingMotionTokens.stepStaggerMs}>
-              <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: 2 }}>
-                <Icon aria-hidden="true" color="action" fontSize="small" />
+              <Box
+                sx={{
+                  p: 2,
+                  borderRadius: 2.5,
+                  border: 1,
+                  borderColor: 'divider',
+                  bgcolor: 'background.paper',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 2,
+                }}
+              >
+                <Box
+                  sx={{
+                    width: 38,
+                    height: 38,
+                    borderRadius: 2,
+                    bgcolor: landingPalette.primarySoft,
+                    color: landingPalette.primaryVibrant,
+                    display: 'grid',
+                    placeItems: 'center',
+                    flexShrink: 0,
+                  }}
+                >
+                  <Icon aria-hidden="true" fontSize="small" />
+                </Box>
                 <Typography variant="body2">{text}</Typography>
               </Box>
             </Reveal>

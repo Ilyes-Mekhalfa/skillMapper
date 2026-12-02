@@ -1,3 +1,4 @@
+// src/features/landing/Reveal.tsx
 import type { ReactNode } from 'react';
 import Box from '@mui/material/Box';
 
@@ -26,7 +27,7 @@ export function Reveal({ children, className, delayMs = 0, hoverCard = false }: 
         opacity: visible ? 1 : 0,
         transform: visible ? 'translateY(0)' : `translateY(${landingMotionTokens.revealOffset})`,
         transition: `opacity ${landingMotionTokens.revealDurationMs}ms ${landingMotionTokens.revealEasing}, transform ${landingMotionTokens.revealDurationMs}ms ${landingMotionTokens.revealEasing}`,
-        transitionDelay: `${delayMs}ms`,
+        transitionDelay: `${Math.min(delayMs, 360)}ms`,
       }}
     >
       {children}
