@@ -1,20 +1,37 @@
+// src/features/results/ResultsPage.tsx
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
+import Container from '@mui/material/Container';
 import Stack from '@mui/material/Stack';
+import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
+import RefreshOutlined from '@mui/icons-material/RefreshOutlined';
+import { keyframes } from '@mui/material/styles';
 import { useNavigate, useParams } from 'react-router';
 
 import { ApiError } from '@/api/errors';
+import { landingMotionTokens, landingPalette, layoutTokens } from '@/app/theme';
 import { fr } from '@/i18n/fr';
-import { formatGapAndCoverage, fieldLabel, formatGeneratedAt } from './selectors';
-import { useResults } from './useResults';
+import { CategoryChart } from './components/CategoryChart';
+import { KpiCards } from './components/KpiCards';
+import { MissingSkillsTable } from './components/MissingSkillsTable';
+import { Recommendations } from './components/Recommendations';
 import { ResultsHeader } from './components/ResultsHeader';
 import { ResultsSkeleton } from './components/ResultsSkeleton';
-import { KpiCards } from './components/KpiCards';
-import { CategoryChart } from './components/CategoryChart';
-import { MissingSkillsTable } from './components/MissingSkillsTable';
 import { CoveredSkills, OutdatedSkills } from './components/SkillLists';
-import { Recommendations } from './components/Recommendations';
+import { fieldLabel, formatGapAndCoverage, formatGeneratedAt } from './selectors';
+import { useResults } from './useResults';
+
+const resultsEnter = keyframes`
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+`;
 
 export function ResultsPage() {
   const { id } = useParams<{ id: string }>();
@@ -25,90 +42,166 @@ export function ResultsPage() {
     void navigate(id ? `/dashboard?analysis=${encodeURIComponent(id)}` : '/dashboard');
   };
 
+  const renderStateShell = (content: React.ReactNode) => (
+    <Box
+      sx={{
+        minHeight: '100vh',
+        background: landingPalette.heroGradient,
+        py: { xs: 3, sm: 5 },
+        px: 2,
+      }}
+    >
+      <Container maxWidth={false} sx={{ maxWidth: layoutTokens.container.results }}>
+        {content}
+      </Container>
+    </Box>
+  );
+
   if (!valid) {
-    return (
-      <Stack spacing={2}>
-        <Alert severity="info" role="status">
+    return renderStateShell(
+      <Stack spacing={2} alignItems="flex-start">
+        <Alert
+          severity="info"
+          role="status"
+          sx={{
+            width: '100%',
+            borderRadius: 2.5,
+            bgcolor: landingPalette.primarySoft,
+            border: 1,
+            borderColor: landingPalette.primaryBorder,
+          }}
+        >
           {fr.results.notFound}
         </Alert>
         <Button
           variant="outlined"
+          startIcon={<ArrowBackOutlined fontSize="small" aria-hidden="true" />}
           onClick={() => {
             void navigate('/dashboard');
           }}
         >
           {fr.results.backHome}
         </Button>
-      </Stack>
+      </Stack>,
     );
   }
 
   if (resultQuery.isLoading || analysisQuery.isLoading) {
-    return <ResultsSkeleton />;
+    return renderStateShell(<ResultsSkeleton />);
   }
 
   if (resultQuery.isError) {
     const error = resultQuery.error;
     if (error instanceof ApiError) {
       if (error.status === 404 || error.code === 'ANALYSIS_NOT_FOUND') {
-        return (
-          <Stack spacing={2}>
-            <Alert severity="info" role="status">
+        return renderStateShell(
+          <Stack spacing={2} alignItems="flex-start">
+            <Alert
+              severity="info"
+              role="status"
+              sx={{
+                width: '100%',
+                borderRadius: 2.5,
+                bgcolor: landingPalette.primarySoft,
+                border: 1,
+                borderColor: landingPalette.primaryBorder,
+              }}
+            >
               {fr.results.notFound}
             </Alert>
             <Button
               variant="outlined"
+              startIcon={<ArrowBackOutlined fontSize="small" aria-hidden="true" />}
               onClick={() => {
                 void navigate('/dashboard');
               }}
             >
               {fr.results.backHome}
             </Button>
-          </Stack>
+          </Stack>,
         );
       }
       if (error.status === 409 || error.code === 'ANALYSIS_NOT_READY') {
-        return (
-          <Stack spacing={2}>
-            <Alert severity="info" role="status">
+        return renderStateShell(
+          <Stack spacing={2} alignItems="flex-start">
+            <Alert
+              severity="info"
+              role="status"
+              sx={{
+                width: '100%',
+                borderRadius: 2.5,
+                bgcolor: landingPalette.primarySoft,
+                border: 1,
+                borderColor: landingPalette.primaryBorder,
+              }}
+            >
               {fr.results.notFinished}
             </Alert>
             <Button
               variant="outlined"
+              startIcon={<ArrowBackOutlined fontSize="small" aria-hidden="true" />}
               onClick={() => {
                 backToDashboard();
               }}
             >
               {fr.results.back}
             </Button>
-          </Stack>
+          </Stack>,
         );
       }
       if (error.status === 429) {
         const seconds = error.retryAfterSeconds;
-        return (
-          <Stack spacing={2}>
-            <Alert severity="warning" role="status">
+        return renderStateShell(
+          <Stack spacing={2} alignItems="flex-start">
+            <Alert
+              severity="warning"
+              role="status"
+              sx={{
+                width: '100%',
+                borderRadius: 2.5,
+                bgcolor: landingPalette.amberSoft,
+                border: 1,
+                borderColor: 'warning.light',
+              }}
+            >
               {seconds !== null
                 ? fr.results.rateLimit(new Intl.NumberFormat('fr-FR').format(seconds))
                 : fr.results.networkError}
             </Alert>
-            <Button variant="contained" onClick={() => void resultQuery.refetch()}>
+            <Button
+              variant="contained"
+              startIcon={<RefreshOutlined fontSize="small" aria-hidden="true" />}
+              onClick={() => void resultQuery.refetch()}
+            >
               {fr.results.retry}
             </Button>
-          </Stack>
+          </Stack>,
         );
       }
     }
-    return (
-      <Stack spacing={2}>
-        <Alert severity="error" role="alert">
+    return renderStateShell(
+      <Stack spacing={2} alignItems="flex-start">
+        <Alert
+          severity="error"
+          role="alert"
+          sx={{
+            width: '100%',
+            borderRadius: 2.5,
+            bgcolor: landingPalette.roseSoft,
+            border: 1,
+            borderColor: 'error.light',
+          }}
+        >
           {fr.results.networkError}
         </Alert>
-        <Button variant="contained" onClick={() => void resultQuery.refetch()}>
+        <Button
+          variant="contained"
+          startIcon={<RefreshOutlined fontSize="small" aria-hidden="true" />}
+          onClick={() => void resultQuery.refetch()}
+        >
           {fr.results.retry}
         </Button>
-      </Stack>
+      </Stack>,
     );
   }
 
@@ -118,25 +211,32 @@ export function ResultsPage() {
       status.error_code && status.error_code in fr.results.failures
         ? fr.results.failures[status.error_code as keyof typeof fr.results.failures]
         : fr.results.failed;
-    return (
-      <Stack spacing={2}>
-        <Alert severity="error" role="alert">
+    return renderStateShell(
+      <Stack spacing={2} alignItems="flex-start">
+        <Alert
+          severity="error"
+          role="alert"
+          sx={{
+            width: '100%',
+            borderRadius: 2.5,
+            bgcolor: landingPalette.roseSoft,
+            border: 1,
+            borderColor: 'error.light',
+          }}
+        >
           {failureMessage}
         </Alert>
         <Button
           variant="outlined"
+          startIcon={<ArrowBackOutlined fontSize="small" aria-hidden="true" />}
           onClick={() => {
             backToDashboard();
           }}
         >
           {fr.results.back}
         </Button>
-      </Stack>
+      </Stack>,
     );
-  }
-
-  if (analysisQuery.isError) {
-    // The result is required, but form metadata is optional for rendering.
   }
 
   const result = resultQuery.data;
@@ -152,8 +252,12 @@ export function ResultsPage() {
     result.meta.taxonomy_version,
   );
 
-  return (
-    <Box>
+  return renderStateShell(
+    <Box
+      sx={{
+        animation: `${resultsEnter} ${landingMotionTokens.revealDurationMs}ms ${landingMotionTokens.revealEasing} both`,
+      }}
+    >
       <ResultsHeader
         id={id as string}
         moduleName={moduleName}
@@ -166,13 +270,13 @@ export function ResultsPage() {
         adsCount={result.meta.ads_count}
         skillsCount={result.summary.syllabus_skills_count}
       />
-      <Stack spacing={3}>
+      <Stack spacing={3.5}>
         <CategoryChart categories={result.by_category} />
         <MissingSkillsTable skills={result.missing} />
         <CoveredSkills skills={result.covered} />
         <OutdatedSkills skills={result.outdated} />
         <Recommendations recommendations={result.recommendations} />
       </Stack>
-    </Box>
+    </Box>,
   );
 }

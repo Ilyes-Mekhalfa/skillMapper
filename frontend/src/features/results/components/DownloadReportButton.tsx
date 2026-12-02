@@ -1,12 +1,14 @@
+// src/features/results/components/DownloadReportButton.tsx
 import { useRef, useState } from 'react';
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import CircularProgress from '@mui/material/CircularProgress';
+import PictureAsPdfOutlined from '@mui/icons-material/PictureAsPdfOutlined';
 
 import { downloadReport } from '@/api/analyses';
 import { ApiError } from '@/api/errors';
-import { visuallyHiddenSx } from '@/app/theme';
+import { landingPalette, visuallyHiddenSx } from '@/app/theme';
 import { fr } from '@/i18n/fr';
 import { fallbackReportFilename } from '../selectors';
 
@@ -78,7 +80,13 @@ export function DownloadReportButton({ id, moduleName }: DownloadReportButtonPro
       </Box>
       <Button
         variant="contained"
-        startIcon={downloading ? <CircularProgress color="inherit" /> : null}
+        startIcon={
+          downloading ? (
+            <CircularProgress size={18} color="inherit" aria-hidden="true" />
+          ) : (
+            <PictureAsPdfOutlined fontSize="small" aria-hidden="true" />
+          )
+        }
         onClick={() => {
           void handleDownload();
         }}
@@ -88,7 +96,17 @@ export function DownloadReportButton({ id, moduleName }: DownloadReportButtonPro
         {downloading ? fr.results.downloading : fr.results.download}
       </Button>
       {error && (
-        <Alert severity="error" role="alert" sx={{ mt: 1 }}>
+        <Alert
+          severity="error"
+          role="alert"
+          sx={{
+            mt: 1,
+            borderRadius: 2,
+            bgcolor: landingPalette.roseSoft,
+            border: 1,
+            borderColor: 'error.light',
+          }}
+        >
           {error}
         </Alert>
       )}
