@@ -1,18 +1,20 @@
-/**
- * AnalysisForm — institution metadata + PDF upload + submit button.
- * Enforces anti-duplicate locking via `isLocked` and ref guard,
- * client-side French validation, and 429 countdown.
- */
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import CircularProgress from '@mui/material/CircularProgress';
+import InputAdornment from '@mui/material/InputAdornment';
 import MenuItem from '@mui/material/MenuItem';
 import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
+import ApartmentOutlined from '@mui/icons-material/ApartmentOutlined';
+import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
+import CalendarMonthOutlined from '@mui/icons-material/CalendarMonthOutlined';
+import CategoryOutlined from '@mui/icons-material/CategoryOutlined';
+import MenuBookOutlined from '@mui/icons-material/MenuBookOutlined';
 
-import { DEFAULT_FIELD_VALUE, FIELD_MAX_LENGTHS, FIELDS } from '@/features/analysis/constants';
+import { landingPalette } from '@/app/theme';
+import { InstitutionBanner } from '@/features/analysis/components/InstitutionBanner';
 import { PdfDropzone } from '@/features/analysis/components/PdfDropzone';
+import { DEFAULT_FIELD_VALUE, FIELD_MAX_LENGTHS, FIELDS } from '@/features/analysis/constants';
 import type { CountdownState } from '@/hooks/useCountdown';
 import { formatRetryDelay, rateLimitMessage } from '@/i18n/format';
 import { fr } from '@/i18n/fr';
@@ -48,8 +50,18 @@ interface AnalysisFormProps {
   onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
 
+const fieldSx = {
+  '& .MuiOutlinedInput-root': {
+    borderRadius: 2.5,
+    bgcolor: 'background.paper',
+    transition: 'border-color 160ms ease, box-shadow 160ms ease',
+    '&:hover:not(.Mui-disabled) .MuiOutlinedInput-notchedOutline': {
+      borderColor: landingPalette.primaryVibrant,
+    },
+  },
+} as const;
+
 export function AnalysisForm({
-  institutionName,
   values,
   errors,
   isLocked,
@@ -71,10 +83,19 @@ export function AnalysisForm({
       component="form"
       noValidate
       onSubmit={onSubmit}
-      sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}
+      sx={{ display: 'flex', flexDirection: 'column', gap: 2.25 }}
     >
       {countdown.isActive && (
-        <Alert severity="warning" role="status">
+        <Alert
+          severity="warning"
+          role="status"
+          sx={{
+            borderRadius: 2.5,
+            bgcolor: landingPalette.amberSoft,
+            border: 1,
+            borderColor: 'warning.light',
+          }}
+        >
           <span aria-hidden="true">
             {isDailyLimit
               ? fr.dashboard.apiErrors.dailyRateLimit(formatRetryDelay(countdown.remainingSeconds))
@@ -83,12 +104,7 @@ export function AnalysisForm({
         </Alert>
       )}
 
-      <Box>
-        <Typography variant="caption" color="text.secondary">
-          {fr.dashboard.fields.institutionDisplay}
-        </Typography>
-        <Typography variant="body1">{institutionName}</Typography>
-      </Box>
+      <InstitutionBanner institutionName={"The Higher School Of Computer Science, Sidi Bel Abbes"} />
 
       <TextField
         id="analysis-department"
@@ -107,7 +123,19 @@ export function AnalysisForm({
             maxLength: FIELD_MAX_LENGTHS.department,
             'aria-invalid': Boolean(errors.department),
           },
+          input: {
+            startAdornment: (
+              <InputAdornment position="start">
+                <ApartmentOutlined
+                  fontSize="small"
+                  aria-hidden="true"
+                  sx={{ color: errors.department ? 'error.main' : 'text.secondary' }}
+                />
+              </InputAdornment>
+            ),
+          },
         }}
+        sx={fieldSx}
       />
 
       <TextField
@@ -127,13 +155,25 @@ export function AnalysisForm({
             maxLength: FIELD_MAX_LENGTHS.module_name,
             'aria-invalid': Boolean(errors.module_name),
           },
+          input: {
+            startAdornment: (
+              <InputAdornment position="start">
+                <MenuBookOutlined
+                  fontSize="small"
+                  aria-hidden="true"
+                  sx={{ color: errors.module_name ? 'error.main' : 'text.secondary' }}
+                />
+              </InputAdornment>
+            ),
+          },
         }}
+        sx={fieldSx}
       />
 
       <Box
         sx={{
           display: 'grid',
-          gridTemplateColumns: '1fr',
+          gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, minmax(0, 1fr))' },
           gap: 2,
         }}
       >
@@ -154,7 +194,19 @@ export function AnalysisForm({
               maxLength: FIELD_MAX_LENGTHS.academic_year,
               'aria-invalid': Boolean(errors.academic_year),
             },
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  <CalendarMonthOutlined
+                    fontSize="small"
+                    aria-hidden="true"
+                    sx={{ color: errors.academic_year ? 'error.main' : 'text.secondary' }}
+                  />
+                </InputAdornment>
+              ),
+            },
           }}
+          sx={fieldSx}
         />
 
         <TextField
@@ -164,6 +216,16 @@ export function AnalysisForm({
           value={DEFAULT_FIELD_VALUE}
           disabled
           fullWidth
+          slotProps={{
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  <CategoryOutlined fontSize="small" aria-hidden="true" sx={{ color: 'text.secondary' }} />
+                </InputAdornment>
+              ),
+            },
+          }}
+          sx={fieldSx}
         >
           {FIELDS.map((opt) => (
             <MenuItem key={opt.value} value={opt.value} disabled={!opt.enabled}>
@@ -180,14 +242,18 @@ export function AnalysisForm({
         onFileSelect={onFileSelect}
       />
 
-      <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
+      <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1, pt: 0.5 }}>
         <Button
           type="submit"
           variant="contained"
+          size="large"
           fullWidth
           disabled={submitDisabled}
           startIcon={
             isSubmitting ? <CircularProgress size={18} color="inherit" aria-hidden="true" /> : null
+          }
+          endIcon={
+            !isSubmitting ? <ArrowForwardOutlined fontSize="small" aria-hidden="true" /> : null
           }
         >
           {isSubmitting ? fr.dashboard.actions.submitting : fr.dashboard.actions.submit}

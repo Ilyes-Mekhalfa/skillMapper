@@ -1,31 +1,24 @@
-/**
- * DashboardPage — single-page syllabus analysis submission & live progress.
- *
- * Restores state on load via:
- *   1. ?analysis=<uuid> → GET /analyses/{id}
- *   2. else GET /analyses/active
- *   3. else idle
- *
- * Uses useAnalysisFlow (reducer) + useAnalysisPolling (2 s interval).
- */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
 import Container from '@mui/material/Container';
-import Skeleton from '@mui/material/Skeleton';
-import Typography from '@mui/material/Typography';
+import InfoOutlined from '@mui/icons-material/InfoOutlined';
+import { keyframes } from '@mui/material/styles';
 import { useSearchParams } from 'react-router';
 
 import { createAnalysis, getActiveAnalysis, getAnalysis } from '@/api/analyses';
 import { ApiError, getErrorMessage } from '@/api/errors';
+import { landingMotionTokens, landingPalette } from '@/app/theme';
 import {
   AnalysisForm,
   type AnalysisFormErrors,
   type AnalysisFormValues,
 } from '@/features/analysis/components/AnalysisForm';
 import { AnalysisStatusPanel } from '@/features/analysis/components/AnalysisStatusPanel';
+import { DashboardHeader } from '@/features/analysis/components/DashboardHeader';
+import { DashboardSkeleton } from '@/features/analysis/components/DashboardSkeleton';
 import {
   DEFAULT_FIELD_VALUE,
   DEFAULT_RATE_LIMIT_SECONDS,
@@ -38,10 +31,21 @@ import {
   validatePdfFile,
   validateRequiredText,
 } from '@/features/analysis/validators';
-import { useCountdown } from '@/hooks/useCountdown';
 import { useAuth } from '@/features/auth/useAuth';
+import { useCountdown } from '@/hooks/useCountdown';
 import { fr } from '@/i18n/fr';
 import type { AnalysisRead } from '@/types/api';
+
+const dashboardEnter = keyframes`
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+`;
 
 const EMPTY_VALUES: AnalysisFormValues = {
   department: '',
@@ -100,7 +104,6 @@ export function DashboardPage() {
     [setSearchParams],
   );
 
-  // Sync form values from a restored AnalysisRead if the backend returned them
   const syncValuesFromAnalysis = useCallback((a: AnalysisRead) => {
     setValues((prev) => ({
       ...prev,
@@ -110,7 +113,6 @@ export function DashboardPage() {
     }));
   }, []);
 
-  // Bootstrap restore: ?analysis= → GET /analyses/{id}, else GET /analyses/active
   useEffect(() => {
     if (restoredRef.current) return;
     restoredRef.current = true;
@@ -162,7 +164,6 @@ export function DashboardPage() {
     void restore();
   }, [dispatch, searchParams, setAnalysisParam, syncValuesFromAnalysis]);
 
-  // Warn beforeunload while uploading
   useEffect(() => {
     if (state.phase !== 'submitting') return;
     const handler = (e: BeforeUnloadEvent) => {
@@ -237,7 +238,6 @@ export function DashboardPage() {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    // Layer 1 anti-duplicate guard
     if (submitLockRef.current || state.phase !== 'idle' || countdown.isActive) {
       return;
     }
@@ -299,7 +299,6 @@ export function DashboardPage() {
       });
     } catch (err: unknown) {
       if (err instanceof ApiError) {
-        // Layer 3 anti-duplicate: 409 ANALYSIS_ALREADY_RUNNING
         if (err.status === 409 && err.code === 'ANALYSIS_ALREADY_RUNNING') {
           try {
             const active = await getActiveAnalysis();
@@ -368,66 +367,85 @@ export function DashboardPage() {
   };
 
   return (
-    <Container maxWidth="sm" disableGutters>
-      <Box sx={{ mb: 3 }}>
-        <Typography variant="h4" component="h1">
-          {fr.dashboard.title}
-        </Typography>
-      </Box>
+    <Box
+      sx={{
+        minHeight: '100vh',
+        background: landingPalette.heroGradient,
+        py: { xs: 3, sm: 5 },
+        px: 2,
+      }}
+    >
+      <Container maxWidth="sm" disableGutters>
+        <DashboardHeader />
 
-      <Card>
-        <CardContent sx={{ p: 3 }}>
-          {state.phase === 'idle' && state.infoMessage && (
-            <Alert severity="info" role="status" sx={{ mb: 3 }}>
-              {state.infoMessage}
-            </Alert>
-          )}
+        <Card
+          data-landing-reveal="true"
+          sx={{
+            overflow: 'hidden',
+            borderRadius: 3.5,
+            borderColor: landingPalette.primaryBorder,
+            boxShadow: '0 20px 44px -18px rgba(30, 64, 175, 0.16)',
+            animation: `${dashboardEnter} ${landingMotionTokens.revealDurationMs}ms ${landingMotionTokens.revealEasing} both`,
+            '&::before': {
+              content: '""',
+              display: 'block',
+              height: 5,
+              background: `linear-gradient(90deg, ${landingPalette.primaryVibrant} 0%, ${landingPalette.teal} 100%)`,
+            },
+          }}
+        >
+          <CardContent sx={{ p: { xs: 2.5, sm: 3.5 } }}>
+            {state.phase === 'idle' && state.infoMessage && (
+              <Alert
+                severity="info"
+                role="status"
+                icon={<InfoOutlined fontSize="small" />}
+                sx={{
+                  mb: 3,
+                  borderRadius: 2.5,
+                  bgcolor: landingPalette.primarySoft,
+                  border: 1,
+                  borderColor: landingPalette.primaryBorder,
+                }}
+              >
+                {state.infoMessage}
+              </Alert>
+            )}
 
-          <AnalysisStatusPanel
-            state={state}
-            isReconnecting={polling.isReconnecting}
-            hasPersistentError={polling.hasPersistentError}
-            onManualPollRetry={polling.manualRetry}
-            onRetry={handleRetry}
-            onNewAnalysis={handleNewAnalysis}
-          />
-
-          {state.phase === 'restoring' ? (
-            <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-              <Skeleton variant="text" />
-              <Skeleton variant="text" />
-              <Skeleton variant="text" />
-              <Skeleton
-                variant="rounded"
-                sx={{ height: (currentTheme) => currentTheme.spacing(18) }}
-              />
-              <Skeleton
-                variant="rounded"
-                sx={{ height: (currentTheme) => currentTheme.spacing(6) }}
-              />
-            </Box>
-          ) : (
-            <AnalysisForm
-              institutionName={user?.institution_name ?? ''}
-              values={values}
-              errors={errors}
-              isLocked={isLocked}
-              isSubmitting={state.phase === 'submitting'}
-              countdown={countdown}
-              isDailyLimit={isDailyLimit}
-              departmentRef={departmentRef}
-              moduleRef={moduleRef}
-              academicYearRef={academicYearRef}
-              onChangeField={handleChangeField}
-              onBlurField={handleBlurField}
-              onFileSelect={handleFileSelect}
-              onSubmit={(e) => {
-                void handleSubmit(e);
-              }}
+            <AnalysisStatusPanel
+              state={state}
+              isReconnecting={polling.isReconnecting}
+              hasPersistentError={polling.hasPersistentError}
+              onManualPollRetry={polling.manualRetry}
+              onRetry={handleRetry}
+              onNewAnalysis={handleNewAnalysis}
             />
-          )}
-        </CardContent>
-      </Card>
-    </Container>
+
+            {state.phase === 'restoring' ? (
+              <DashboardSkeleton />
+            ) : (
+              <AnalysisForm
+                institutionName={user?.institution_name ?? ''}
+                values={values}
+                errors={errors}
+                isLocked={isLocked}
+                isSubmitting={state.phase === 'submitting'}
+                countdown={countdown}
+                isDailyLimit={isDailyLimit}
+                departmentRef={departmentRef}
+                moduleRef={moduleRef}
+                academicYearRef={academicYearRef}
+                onChangeField={handleChangeField}
+                onBlurField={handleBlurField}
+                onFileSelect={handleFileSelect}
+                onSubmit={(e) => {
+                  void handleSubmit(e);
+                }}
+              />
+            )}
+          </CardContent>
+        </Card>
+      </Container>
+    </Box>
   );
 }
