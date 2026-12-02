@@ -14,3 +14,4 @@ ignore_missing_imports = true
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--cov=app --cov-report=term-missing"
+markers = ["integration: tests requiring an explicitly configured real service"]

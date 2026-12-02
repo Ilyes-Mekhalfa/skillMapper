@@ -1,0 +1,49 @@
+{
+  "_comment": "Hand-labelled draft (skills TAUGHT in the module; skills only mentioned in prerequisites/bibliography are NOT expected). The team must review before using it as ground truth.",
+  "syllabus_algorithmique.pdf": [
+    "algorithmique",
+    "recursivite",
+    "complexite",
+    "structures_donnees",
+    "c",
+    "python",
+    "ide",
+    "logique_math"
+  ],
+  "syllabus_bases_de_donnees.pdf": [
+    "sgbd",
+    "merise",
+    "er_model",
+    "algebre_relationnelle",
+    "normalisation",
+    "sql",
+    "sql_proc",
+    "transactions",
+    "indexation",
+    "nosql",
+    "mongodb",
+    "oracle",
+    "mysql",
+    "db_tools"
+  ],
+  "syllabus_developpement_web.pdf": [
+    "web_dev",
+    "http_protocol",
+    "web_server",
+    "html",
+    "css",
+    "bootstrap",
+    "responsive",
+    "javascript",
+    "ajax",
+    "json_xml",
+    "php",
+    "mysql",
+    "mvc",
+    "rest_api",
+    "owasp",
+    "hebergement",
+    "ide",
+    "architecture_logicielle"
+  ]
+}

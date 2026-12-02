@@ -390,12 +390,14 @@ Each phase is **short and independently reviewable**, given to the AI agent with
 ### Phase 8 — Scraping module
 - `base.py`, first scraper, importer, CLI, dedup, polite behaviour; document ToS check.
 - **Done when:** CLI collects ≥ 50 ads into DB without duplicates; failures degrade gracefully to the CSV importer.
+- **Status: Done**
 
 ### Phase 9 — Analysis API & processing
 - `POST /analyses` (validation, storage, 202), background execution, status/progress, `/result`, `/active`, server-side concurrency lock (409), watchdog timeout.
 - **Done when:** end-to-end API test: upload → poll → done → result; second concurrent upload returns `409`; invalid files rejected with proper codes.
 
 ### Phase 10 — PDF report
+- **Status: Done**
 - `report_service.py` (HTML template in French + charts) and `/analyses/{id}/report`.
 - **Done when:** generated PDF contains institution info, KPIs, charts, missing-skills table, recommendations; opens correctly.
 

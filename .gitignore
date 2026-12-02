@@ -17,9 +17,14 @@ build/
 backend/storage/
 node_modules/
 dist/
+coverage/
+*.tsbuildinfo
+.vercel/
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
 *.suo
 *.swp
+# Frontend env (never commit)
+frontend/.env

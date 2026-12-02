@@ -1,0 +1,65 @@
+{
+  "field": "it",
+  "version": "1.0",
+  "language": "fr",
+  "min_ads": 30,
+  "top_n": 30,
+  "outdated_demand_threshold": 0.05,
+  "severity_thresholds": {
+    "critique": 0.5,
+    "important": 0.25
+  },
+  "gap_scope": "categories_touched",
+  "gap_scope_options": [
+    "all",
+    "categories_touched"
+  ],
+  "scope_min_skills_per_category": 2,
+  "excluded_from_gap": [
+    "anglais",
+    "web_dev",
+    "ide",
+    "ms_office"
+  ],
+  "outdated_types": [
+    "technology"
+  ],
+  "recommendations": {
+    "max_items": 10
+  },
+  "extraction": {
+    "ignore_sections": [
+      "prérequis",
+      "prerequis",
+      "bibliographie",
+      "références",
+      "references"
+    ],
+    "fuzzy": {
+      "enabled": true,
+      "threshold": 90,
+      "min_token_length": 5,
+      "apply_to_job_ads": false
+    },
+    "embeddings": {
+      "enabled": false,
+      "model": "paraphrase-multilingual-MiniLM-L12-v2",
+      "threshold": 0.75
+    },
+    "weak_aliases": [
+      "authentification",
+      "autorisation",
+      "services web",
+      "web services",
+      "classification",
+      "regression",
+      "cloud",
+      "deploiement",
+      "reseaux",
+      "reseau local"
+    ],
+    "max_evidence_per_skill": 3,
+    "evidence_max_chars": 160
+  },
+  "min_syllabus_chars": 200
+}

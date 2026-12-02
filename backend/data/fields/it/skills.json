@@ -1,0 +1,3352 @@
+{
+  "field": "it",
+  "version": "1.0",
+  "language": "fr",
+  "categories": [
+    "Langages de programmation",
+    "Web (front/back)",
+    "Développement mobile",
+    "Bases de données",
+    "DevOps & Cloud",
+    "Réseaux & Sécurité",
+    "IA & Data",
+    "Génie logiciel & méthodes",
+    "Systèmes d'exploitation",
+    "Outils"
+  ],
+  "skills": [
+    {
+      "id": "python",
+      "canonical": "Python",
+      "category": "Langages de programmation",
+      "aliases": [
+        "python",
+        "python 3",
+        "programmation python"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "java",
+      "canonical": "Java",
+      "category": "Langages de programmation",
+      "aliases": [
+        "java",
+        "java se",
+        "java ee",
+        "jee",
+        "j2ee",
+        "jdk"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "javascript",
+      "canonical": "JavaScript",
+      "category": "Langages de programmation",
+      "aliases": [
+        "javascript",
+        "java script",
+        "js",
+        "ecmascript",
+        "es6",
+        "vanilla js"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "typescript",
+      "canonical": "TypeScript",
+      "category": "Langages de programmation",
+      "aliases": [
+        "typescript",
+        "type script",
+        "ts"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "c",
+      "canonical": "C",
+      "category": "Langages de programmation",
+      "aliases": [
+        "langage c",
+        "programmation en c",
+        "programmation c",
+        "c ansi",
+        "c standard"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "cpp",
+      "canonical": "C++",
+      "category": "Langages de programmation",
+      "aliases": [
+        "c++",
+        "cpp",
+        "langage c++",
+        "programmation c++"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "csharp",
+      "canonical": "C#",
+      "category": "Langages de programmation",
+      "aliases": [
+        "c#",
+        "c sharp",
+        "csharp",
+        "langage c#"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "php",
+      "canonical": "PHP",
+      "category": "Langages de programmation",
+      "aliases": [
+        "php",
+        "php 8",
+        "php7",
+        "php 7"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "go",
+      "canonical": "Go",
+      "category": "Langages de programmation",
+      "aliases": [
+        "golang",
+        "langage go"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "rust",
+      "canonical": "Rust",
+      "category": "Langages de programmation",
+      "aliases": [
+        "rust",
+        "langage rust"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "kotlin",
+      "canonical": "Kotlin",
+      "category": "Langages de programmation",
+      "aliases": [
+        "kotlin"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "swift",
+      "canonical": "Swift",
+      "category": "Langages de programmation",
+      "aliases": [
+        "swift",
+        "swiftui"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "dart",
+      "canonical": "Dart",
+      "category": "Langages de programmation",
+      "aliases": [
+        "dart",
+        "langage dart"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ruby",
+      "canonical": "Ruby",
+      "category": "Langages de programmation",
+      "aliases": [
+        "ruby",
+        "ruby on rails",
+        "rails"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "r_lang",
+      "canonical": "R",
+      "category": "Langages de programmation",
+      "aliases": [
+        "langage r",
+        "rstudio",
+        "r studio",
+        "programmation r"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "matlab",
+      "canonical": "MATLAB",
+      "category": "Langages de programmation",
+      "aliases": [
+        "matlab",
+        "scilab",
+        "octave"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "scala",
+      "canonical": "Scala",
+      "category": "Langages de programmation",
+      "aliases": [
+        "scala"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "pascal",
+      "canonical": "Pascal",
+      "category": "Langages de programmation",
+      "aliases": [
+        "pascal",
+        "delphi",
+        "langage pascal"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "assembleur",
+      "canonical": "Assembleur",
+      "category": "Langages de programmation",
+      "aliases": [
+        "assembleur",
+        "assembly",
+        "langage assembleur",
+        "x86",
+        "mips"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "bash",
+      "canonical": "Bash / Shell",
+      "category": "Langages de programmation",
+      "aliases": [
+        "bash / shell",
+        "bash",
+        "shell",
+        "scripts shell",
+        "script shell",
+        "shell script",
+        "shell scripting",
+        "scripting bash"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "powershell",
+      "canonical": "PowerShell",
+      "category": "Langages de programmation",
+      "aliases": [
+        "powershell",
+        "power shell"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "sql_proc",
+      "canonical": "PL/SQL",
+      "category": "Langages de programmation",
+      "aliases": [
+        "pl/sql",
+        "plsql",
+        "pl sql",
+        "t-sql",
+        "transact-sql",
+        "procédures stockées",
+        "déclencheurs",
+        "triggers sql"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "lisp_prolog",
+      "canonical": "Prolog / Lisp",
+      "category": "Langages de programmation",
+      "aliases": [
+        "prolog / lisp",
+        "prolog",
+        "lisp",
+        "programmation logique"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "vba",
+      "canonical": "VBA",
+      "category": "Langages de programmation",
+      "aliases": [
+        "vba",
+        "macros excel",
+        "visual basic"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "html",
+      "canonical": "HTML",
+      "category": "Web (front/back)",
+      "aliases": [
+        "html",
+        "html5",
+        "html 5",
+        "langage html"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "css",
+      "canonical": "CSS",
+      "category": "Web (front/back)",
+      "aliases": [
+        "css",
+        "css3",
+        "css 3",
+        "feuilles de style"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "sass",
+      "canonical": "Sass / SCSS",
+      "category": "Web (front/back)",
+      "aliases": [
+        "sass / scss",
+        "sass",
+        "scss",
+        "less css"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "bootstrap",
+      "canonical": "Bootstrap",
+      "category": "Web (front/back)",
+      "aliases": [
+        "bootstrap"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "tailwind",
+      "canonical": "Tailwind CSS",
+      "category": "Web (front/back)",
+      "aliases": [
+        "tailwind",
+        "tailwindcss",
+        "tailwind css"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "material_ui",
+      "canonical": "Material UI",
+      "category": "Web (front/back)",
+      "aliases": [
+        "material ui",
+        "mui",
+        "material-ui",
+        "angular material"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "react",
+      "canonical": "React",
+      "category": "Web (front/back)",
+      "aliases": [
+        "react",
+        "reactjs",
+        "react.js",
+        "react js",
+        "redux",
+        "react hooks"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "angular",
+      "canonical": "Angular",
+      "category": "Web (front/back)",
+      "aliases": [
+        "angular",
+        "angularjs",
+        "angular js",
+        "angular 2+",
+        "rxjs"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "vue",
+      "canonical": "Vue.js",
+      "category": "Web (front/back)",
+      "aliases": [
+        "vue",
+        "vuejs",
+        "vue.js",
+        "vue js",
+        "nuxt",
+        "nuxtjs",
+        "pinia",
+        "vuex"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "nextjs",
+      "canonical": "Next.js",
+      "category": "Web (front/back)",
+      "aliases": [
+        "next.js",
+        "nextjs",
+        "next js"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "nodejs",
+      "canonical": "Node.js",
+      "category": "Web (front/back)",
+      "aliases": [
+        "node.js",
+        "nodejs",
+        "node js",
+        "node"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "express",
+      "canonical": "Express.js",
+      "category": "Web (front/back)",
+      "aliases": [
+        "express",
+        "expressjs",
+        "express.js"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "nestjs",
+      "canonical": "NestJS",
+      "category": "Web (front/back)",
+      "aliases": [
+        "nestjs",
+        "nest.js",
+        "nest js"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "django",
+      "canonical": "Django",
+      "category": "Web (front/back)",
+      "aliases": [
+        "django",
+        "django rest framework",
+        "drf"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "flask",
+      "canonical": "Flask",
+      "category": "Web (front/back)",
+      "aliases": [
+        "flask"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "fastapi",
+      "canonical": "FastAPI",
+      "category": "Web (front/back)",
+      "aliases": [
+        "fastapi",
+        "fast api"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "laravel",
+      "canonical": "Laravel",
+      "category": "Web (front/back)",
+      "aliases": [
+        "laravel",
+        "eloquent"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "symfony",
+      "canonical": "Symfony",
+      "category": "Web (front/back)",
+      "aliases": [
+        "symfony",
+        "doctrine",
+        "twig"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "codeigniter",
+      "canonical": "CodeIgniter",
+      "category": "Web (front/back)",
+      "aliases": [
+        "codeigniter",
+        "code igniter"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "spring_boot",
+      "canonical": "Spring Boot",
+      "category": "Web (front/back)",
+      "aliases": [
+        "spring boot",
+        "springboot",
+        "spring",
+        "spring mvc",
+        "spring framework",
+        "spring data",
+        "spring security"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "dotnet",
+      "canonical": "ASP.NET / .NET",
+      "category": "Web (front/back)",
+      "aliases": [
+        "asp.net / .net",
+        ".net",
+        "dotnet",
+        "asp.net",
+        "asp.net core",
+        ".net core",
+        "net core",
+        "entity framework"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "rest_api",
+      "canonical": "API REST",
+      "category": "Web (front/back)",
+      "aliases": [
+        "api rest",
+        "apis rest",
+        "restful",
+        "api restful",
+        "services rest",
+        "web services rest",
+        "services web rest",
+        "rest api",
+        "rest apis",
+        "api",
+        "apis",
+        "api web",
+        "conception d'api",
+        "conception d'apis",
+        "développement d'api"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "graphql",
+      "canonical": "GraphQL",
+      "category": "Web (front/back)",
+      "aliases": [
+        "graphql",
+        "graph ql",
+        "apollo"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "websocket",
+      "canonical": "WebSocket",
+      "category": "Web (front/back)",
+      "aliases": [
+        "websocket",
+        "websockets",
+        "socket.io",
+        "socketio",
+        "temps réel"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "soap",
+      "canonical": "SOAP / Web Services",
+      "category": "Web (front/back)",
+      "aliases": [
+        "soap / web services",
+        "soap",
+        "wsdl",
+        "web services",
+        "services web"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "json_xml",
+      "canonical": "JSON / XML",
+      "category": "Web (front/back)",
+      "aliases": [
+        "json / xml",
+        "json",
+        "xml",
+        "xslt",
+        "xpath",
+        "yaml"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "ajax",
+      "canonical": "AJAX",
+      "category": "Web (front/back)",
+      "aliases": [
+        "ajax",
+        "fetch api",
+        "axios",
+        "xmlhttprequest"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "jquery",
+      "canonical": "jQuery",
+      "category": "Web (front/back)",
+      "aliases": [
+        "jquery",
+        "j query"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "responsive",
+      "canonical": "Responsive design",
+      "category": "Web (front/back)",
+      "aliases": [
+        "responsive",
+        "responsive design",
+        "design responsive",
+        "mobile first",
+        "mobile-first",
+        "web adaptatif"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "ux_ui",
+      "canonical": "UX / UI design",
+      "category": "Web (front/back)",
+      "aliases": [
+        "ux / ui design",
+        "ux",
+        "ui",
+        "ux/ui",
+        "ui/ux",
+        "ergonomie web",
+        "expérience utilisateur",
+        "design d'interface",
+        "maquettage",
+        "wireframe",
+        "wireframes"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "seo",
+      "canonical": "SEO",
+      "category": "Web (front/back)",
+      "aliases": [
+        "seo",
+        "référencement naturel",
+        "référencement",
+        "optimisation seo"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "wordpress",
+      "canonical": "WordPress",
+      "category": "Web (front/back)",
+      "aliases": [
+        "wordpress",
+        "word press",
+        "woocommerce",
+        "elementor",
+        "thèmes wordpress"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "cms",
+      "canonical": "CMS",
+      "category": "Web (front/back)",
+      "aliases": [
+        "cms",
+        "prestashop",
+        "joomla",
+        "drupal",
+        "strapi"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "mvc",
+      "canonical": "Architecture MVC",
+      "category": "Web (front/back)",
+      "aliases": [
+        "mvc",
+        "architecture mvc",
+        "modèle-vue-contrôleur",
+        "modèle vue contrôleur",
+        "mvvm"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "web_dev",
+      "canonical": "Développement web",
+      "category": "Web (front/back)",
+      "aliases": [
+        "développement web",
+        "programmation web",
+        "web development",
+        "applications web",
+        "application web",
+        "sites web",
+        "site web dynamique",
+        "web dynamique",
+        "web statique",
+        "full stack",
+        "fullstack",
+        "full-stack",
+        "front-end",
+        "frontend",
+        "front end",
+        "back-end",
+        "backend",
+        "back end"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "web_server",
+      "canonical": "Serveur web",
+      "category": "Web (front/back)",
+      "aliases": [
+        "nginx",
+        "apache",
+        "apache2",
+        "serveur web",
+        "serveurs web",
+        "tomcat",
+        "iis"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "http_protocol",
+      "canonical": "Protocole HTTP",
+      "category": "Web (front/back)",
+      "aliases": [
+        "http",
+        "https",
+        "protocole http",
+        "requêtes http",
+        "cookies",
+        "sessions web",
+        "cors"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "pwa",
+      "canonical": "PWA",
+      "category": "Web (front/back)",
+      "aliases": [
+        "pwa",
+        "progressive web app",
+        "service worker"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "webpack_vite",
+      "canonical": "Vite / Webpack",
+      "category": "Web (front/back)",
+      "aliases": [
+        "vite / webpack",
+        "vite",
+        "webpack",
+        "bundler",
+        "rollup",
+        "parcel"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "flutter",
+      "canonical": "Flutter",
+      "category": "Développement mobile",
+      "aliases": [
+        "flutter",
+        "getx flutter",
+        "bloc flutter"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "react_native",
+      "canonical": "React Native",
+      "category": "Développement mobile",
+      "aliases": [
+        "react native",
+        "react-native",
+        "expo"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "android",
+      "canonical": "Android",
+      "category": "Développement mobile",
+      "aliases": [
+        "android",
+        "android studio",
+        "jetpack compose",
+        "android sdk"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ios",
+      "canonical": "iOS",
+      "category": "Développement mobile",
+      "aliases": [
+        "ios",
+        "xcode",
+        "développement ios",
+        "cocoa"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ionic",
+      "canonical": "Ionic / Cordova",
+      "category": "Développement mobile",
+      "aliases": [
+        "ionic / cordova",
+        "ionic",
+        "cordova",
+        "capacitor",
+        "phonegap"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "mobile_dev",
+      "canonical": "Développement mobile",
+      "category": "Développement mobile",
+      "aliases": [
+        "développement mobile",
+        "applications mobiles",
+        "application mobile",
+        "apps mobiles",
+        "mobile app",
+        "mobile apps",
+        "cross-platform",
+        "cross platform",
+        "multiplateforme"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "firebase",
+      "canonical": "Firebase",
+      "category": "Développement mobile",
+      "aliases": [
+        "firebase",
+        "firestore",
+        "firebase auth"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "sql",
+      "canonical": "SQL",
+      "category": "Bases de données",
+      "aliases": [
+        "sql",
+        "langage sql",
+        "requêtes sql",
+        "requêtes sql avancées",
+        "jointures",
+        "sgbd relationnel",
+        "sgbdr",
+        "base de données relationnelle",
+        "bases de données relationnelles",
+        "ddl",
+        "dml",
+        "select sql"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "postgresql",
+      "canonical": "PostgreSQL",
+      "category": "Bases de données",
+      "aliases": [
+        "postgresql",
+        "postgres",
+        "postgre sql",
+        "pgsql",
+        "postgis"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "mysql",
+      "canonical": "MySQL / MariaDB",
+      "category": "Bases de données",
+      "aliases": [
+        "mysql / mariadb",
+        "mysql",
+        "mariadb",
+        "my sql",
+        "phpmyadmin"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "sql_server",
+      "canonical": "SQL Server",
+      "category": "Bases de données",
+      "aliases": [
+        "sql server",
+        "sqlserver",
+        "mssql",
+        "ms sql",
+        "microsoft sql server",
+        "ssms",
+        "ssis",
+        "ssrs"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "oracle",
+      "canonical": "Oracle Database",
+      "category": "Bases de données",
+      "aliases": [
+        "oracle",
+        "oracle database",
+        "oracle db",
+        "oracle 19c",
+        "oracle 11g",
+        "oracle 12c"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "sqlite",
+      "canonical": "SQLite",
+      "category": "Bases de données",
+      "aliases": [
+        "sqlite",
+        "sqlite3"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "mongodb",
+      "canonical": "MongoDB",
+      "category": "Bases de données",
+      "aliases": [
+        "mongodb",
+        "mongo db",
+        "mongo",
+        "mongoose"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "redis",
+      "canonical": "Redis",
+      "category": "Bases de données",
+      "aliases": [
+        "redis"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "elasticsearch",
+      "canonical": "Elasticsearch",
+      "category": "Bases de données",
+      "aliases": [
+        "elasticsearch",
+        "elastic search",
+        "elk",
+        "kibana",
+        "logstash",
+        "opensearch"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "nosql",
+      "canonical": "NoSQL",
+      "category": "Bases de données",
+      "aliases": [
+        "nosql",
+        "no sql",
+        "bases nosql",
+        "base nosql",
+        "bases de données nosql",
+        "cassandra",
+        "couchdb",
+        "dynamodb",
+        "neo4j",
+        "bases de données orientées graphe"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "orm",
+      "canonical": "ORM",
+      "category": "Bases de données",
+      "aliases": [
+        "orm",
+        "hibernate",
+        "sqlalchemy",
+        "prisma",
+        "typeorm",
+        "sequelize",
+        "jpa",
+        "mapping objet-relationnel",
+        "mapping objet relationnel"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "merise",
+      "canonical": "Merise",
+      "category": "Bases de données",
+      "aliases": [
+        "merise",
+        "mcd",
+        "mld",
+        "mpd",
+        "modèle conceptuel de données",
+        "modèle logique de données"
+      ],
+      "type": "method"
+    },
+    {
+      "id": "er_model",
+      "canonical": "Modèle entité-association",
+      "category": "Bases de données",
+      "aliases": [
+        "entité-association",
+        "entité association",
+        "modèle entité-association",
+        "diagramme entité-association",
+        "diagramme er",
+        "modèle er",
+        "modèle relationnel",
+        "modélisation de données",
+        "modélisation des données",
+        "conception de bases de données",
+        "conception de base de données"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "normalisation",
+      "canonical": "Normalisation",
+      "category": "Bases de données",
+      "aliases": [
+        "normalisation",
+        "formes normales",
+        "dépendances fonctionnelles",
+        "3nf",
+        "bcnf",
+        "1nf",
+        "2nf"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "algebre_relationnelle",
+      "canonical": "Algèbre relationnelle",
+      "category": "Bases de données",
+      "aliases": [
+        "algèbre relationnelle",
+        "calcul relationnel",
+        "projection sélection jointure"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "transactions",
+      "canonical": "Transactions & ACID",
+      "category": "Bases de données",
+      "aliases": [
+        "transactions & acid",
+        "transactions",
+        "transaction",
+        "acid",
+        "propriétés acid",
+        "contrôle de concurrence",
+        "verrouillage",
+        "commit rollback",
+        "gestion des transactions",
+        "isolation des transactions",
+        "interblocage",
+        "deadlock",
+        "interblocages"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "indexation",
+      "canonical": "Indexation & optimisation SQL",
+      "category": "Bases de données",
+      "aliases": [
+        "indexation & optimisation sql",
+        "indexation",
+        "index b-tree",
+        "b-tree",
+        "optimisation de requêtes",
+        "optimisation des requêtes",
+        "plans d'exécution",
+        "plan d'exécution",
+        "explain analyze",
+        "tuning sql",
+        "performance des requêtes"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "data_warehouse",
+      "canonical": "Entrepôt de données",
+      "category": "Bases de données",
+      "aliases": [
+        "entrepôt de données",
+        "data warehouse",
+        "datawarehouse",
+        "data warehousing",
+        "olap",
+        "cube olap",
+        "modèle en étoile",
+        "schéma en étoile",
+        "datamart",
+        "data mart"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "etl",
+      "canonical": "ETL",
+      "category": "Bases de données",
+      "aliases": [
+        "etl",
+        "elt",
+        "talend",
+        "pentaho",
+        "airflow",
+        "apache airflow",
+        "pipelines de données",
+        "pipeline de données",
+        "data pipeline",
+        "data pipelines",
+        "nifi",
+        "ssis etl"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "admin_bd",
+      "canonical": "Administration de bases de données",
+      "category": "Bases de données",
+      "aliases": [
+        "administration de bases de données",
+        "administration de base de données",
+        "administration bd",
+        "sauvegarde et restauration",
+        "réplication",
+        "replication bd",
+        "tuning base de données",
+        "haute disponibilité base de données",
+        "administrateur de bases de données",
+        "administrateur base de données",
+        "dba oracle"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "sgbd",
+      "canonical": "Systèmes de gestion de bases de données",
+      "category": "Bases de données",
+      "aliases": [
+        "systèmes de gestion de bases de données",
+        "sgbd",
+        "système de gestion de bases de données",
+        "gestion de bases de données",
+        "gestion de base de données"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "docker",
+      "canonical": "Docker",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "docker",
+        "dockerfile",
+        "docker compose",
+        "docker-compose",
+        "conteneurs",
+        "conteneurisation",
+        "conteneur docker",
+        "containers",
+        "containerisation",
+        "images docker"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "kubernetes",
+      "canonical": "Kubernetes",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "kubernetes",
+        "k8s",
+        "kubectl",
+        "helm",
+        "openshift",
+        "orchestration de conteneurs"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ci_cd",
+      "canonical": "CI/CD",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "ci/cd",
+        "ci cd",
+        "cicd",
+        "intégration continue",
+        "déploiement continu",
+        "livraison continue",
+        "pipelines ci/cd",
+        "pipeline ci/cd",
+        "pipelines d'intégration continue"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "jenkins",
+      "canonical": "Jenkins",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "jenkins",
+        "jenkinsfile"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "gitlab_ci",
+      "canonical": "GitLab CI",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "gitlab ci",
+        "gitlab-ci",
+        "gitlab ci/cd",
+        "gitlab runner"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "github_actions",
+      "canonical": "GitHub Actions",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "github actions",
+        "githubactions",
+        "workflows github"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "terraform",
+      "canonical": "Terraform / IaC",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "terraform / iac",
+        "terraform",
+        "infrastructure as code",
+        "infrastructure en tant que code",
+        "iac",
+        "pulumi",
+        "cloudformation"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ansible",
+      "canonical": "Ansible",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "ansible",
+        "puppet",
+        "chef",
+        "saltstack",
+        "automatisation de configuration"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "aws",
+      "canonical": "AWS",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "aws",
+        "amazon web services",
+        "ec2",
+        "amazon s3",
+        "aws lambda",
+        "rds",
+        "cloudfront"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "azure",
+      "canonical": "Microsoft Azure",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "azure",
+        "microsoft azure",
+        "azure devops",
+        "azure functions",
+        "azure ad"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "gcp",
+      "canonical": "Google Cloud",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "gcp",
+        "google cloud",
+        "google cloud platform",
+        "bigquery",
+        "cloud run",
+        "firebase hosting"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "cloud_computing",
+      "canonical": "Cloud computing",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "cloud computing",
+        "cloud",
+        "informatique en nuage",
+        "cloud public",
+        "cloud privé",
+        "iaas",
+        "paas",
+        "saas",
+        "services cloud",
+        "architecture cloud"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "devops",
+      "canonical": "DevOps",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "devops",
+        "dev ops",
+        "culture devops",
+        "pratiques devops",
+        "sre",
+        "site reliability",
+        "gitops",
+        "devsecops"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "monitoring",
+      "canonical": "Monitoring & observabilité",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "monitoring & observabilité",
+        "monitoring",
+        "supervision",
+        "prometheus",
+        "grafana",
+        "observabilité",
+        "nagios",
+        "zabbix",
+        "datadog",
+        "sentry",
+        "logs et métriques",
+        "centralisation des logs"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "virtualisation",
+      "canonical": "Virtualisation",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "virtualisation",
+        "vmware",
+        "virtualbox",
+        "hyper-v",
+        "hyperv",
+        "machines virtuelles",
+        "machine virtuelle",
+        "proxmox",
+        "kvm",
+        "vsphere",
+        "esxi",
+        "vagrant"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "serverless",
+      "canonical": "Serverless",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "serverless",
+        "architecture serverless",
+        "functions as a service",
+        "faas",
+        "cloud functions"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "hebergement",
+      "canonical": "Hébergement & déploiement",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "hébergement & déploiement",
+        "déploiement",
+        "mise en production",
+        "mise en prod",
+        "hébergement web",
+        "vps",
+        "heroku",
+        "vercel",
+        "netlify",
+        "render.com",
+        "digitalocean",
+        "ovh",
+        "déployer des applications"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "microservices",
+      "canonical": "Microservices",
+      "category": "DevOps & Cloud",
+      "aliases": [
+        "microservices",
+        "micro-services",
+        "micro services",
+        "architecture microservices",
+        "architecture micro-services",
+        "architecture distribuée",
+        "message broker",
+        "rabbitmq",
+        "kafka",
+        "apache kafka",
+        "bus de messages",
+        "files de messages"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "reseaux",
+      "canonical": "Réseaux informatiques",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "réseaux informatiques",
+        "réseaux",
+        "réseau local",
+        "lan",
+        "wan",
+        "administration réseau",
+        "architecture réseau",
+        "infrastructure réseau",
+        "topologies réseau",
+        "modèle osi",
+        "modèle tcp/ip",
+        "couches osi"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "tcp_ip",
+      "canonical": "TCP/IP",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "tcp/ip",
+        "tcp ip",
+        "tcp",
+        "udp",
+        "ipv4",
+        "ipv6",
+        "adressage ip",
+        "adresse ip",
+        "sous-réseaux",
+        "subnetting",
+        "masque de sous-réseau",
+        "vlsm",
+        "protocole ip"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "cisco",
+      "canonical": "Cisco / CCNA",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "cisco / ccna",
+        "cisco",
+        "ccna",
+        "ccnp",
+        "packet tracer",
+        "ios cisco",
+        "équipements cisco",
+        "gns3"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "routage",
+      "canonical": "Routage & commutation",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "routage & commutation",
+        "routage",
+        "commutation",
+        "ospf",
+        "bgp",
+        "eigrp",
+        "routeurs",
+        "switchs",
+        "switches",
+        "stp",
+        "spanning tree",
+        "routage dynamique",
+        "routage statique",
+        "switching"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "vlan",
+      "canonical": "VLAN",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "vlan",
+        "vlans",
+        "trunk",
+        "802.1q",
+        "inter-vlan"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "services_reseau",
+      "canonical": "Services réseau (DNS, DHCP...)",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "services réseau (dns, dhcp...)",
+        "dns",
+        "dhcp",
+        "ftp",
+        "smtp",
+        "ntp",
+        "snmp",
+        "nat",
+        "pat",
+        "services réseau",
+        "bind9",
+        "active directory dns"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "vpn",
+      "canonical": "VPN",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "vpn",
+        "openvpn",
+        "ipsec",
+        "wireguard",
+        "tunnel vpn",
+        "site-to-site",
+        "accès distant sécurisé"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "firewall",
+      "canonical": "Pare-feu",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "pare-feu",
+        "pare feu",
+        "firewall",
+        "firewalls",
+        "pfsense",
+        "fortinet",
+        "fortigate",
+        "palo alto",
+        "iptables",
+        "ufw",
+        "acl",
+        "listes de contrôle d'accès",
+        "checkpoint firewall"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "cybersecurite",
+      "canonical": "Cybersécurité",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "cybersécurité",
+        "sécurité informatique",
+        "sécurité des systèmes d'information",
+        "ssi",
+        "sécurité des applications",
+        "sécurité applicative",
+        "sécurité réseau",
+        "sécurité des réseaux",
+        "iso 27001",
+        "rssi",
+        "soc",
+        "siem",
+        "analyse de risques",
+        "gestion des risques",
+        "ebios",
+        "hardening",
+        "durcissement"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "cryptographie",
+      "canonical": "Cryptographie",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "cryptographie",
+        "chiffrement",
+        "cryptage",
+        "rsa",
+        "aes",
+        "hachage",
+        "fonctions de hachage",
+        "sha-256",
+        "sha256",
+        "signature numérique",
+        "pki",
+        "certificats",
+        "certificat numérique",
+        "clés publiques",
+        "cryptographie asymétrique",
+        "cryptographie symétrique"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "owasp",
+      "canonical": "OWASP",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "owasp",
+        "owasp top 10",
+        "injection sql",
+        "xss",
+        "csrf",
+        "failles de sécurité",
+        "vulnérabilités web",
+        "sécurisation des applications web"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "pentest",
+      "canonical": "Tests d'intrusion",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "pentest",
+        "tests d'intrusion",
+        "test d'intrusion",
+        "pentesting",
+        "hacking éthique",
+        "ethical hacking",
+        "kali linux",
+        "metasploit",
+        "nmap",
+        "burp suite",
+        "burpsuite",
+        "audit de sécurité",
+        "ctf",
+        "red team",
+        "blue team"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "auth_securite",
+      "canonical": "Authentification (JWT, OAuth)",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "authentification (jwt, oauth)",
+        "jwt",
+        "json web token",
+        "oauth",
+        "oauth2",
+        "oauth 2.0",
+        "openid",
+        "openid connect",
+        "oidc",
+        "authentification",
+        "autorisation",
+        "sso",
+        "keycloak",
+        "rbac",
+        "2fa",
+        "mfa",
+        "authentification multi-facteurs",
+        "gestion des accès"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ssl_tls",
+      "canonical": "SSL/TLS",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "ssl",
+        "tls",
+        "ssl/tls",
+        "https sécurisé",
+        "let's encrypt",
+        "lets encrypt",
+        "certificats ssl",
+        "openssl"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "wireshark",
+      "canonical": "Analyse réseau (Wireshark)",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "analyse réseau (wireshark)",
+        "wireshark",
+        "tcpdump",
+        "analyse de trafic",
+        "analyse de paquets",
+        "sniffing",
+        "analyse réseau"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "wifi_telecom",
+      "canonical": "Wi-Fi & télécoms",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "wi-fi & télécoms",
+        "wifi",
+        "wi-fi",
+        "wlan",
+        "802.11",
+        "réseaux sans fil",
+        "mikrotik",
+        "ubiquiti",
+        "fibre optique",
+        "ftth",
+        "télécommunications",
+        "voip",
+        "asterisk",
+        "téléphonie ip"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "iot",
+      "canonical": "IoT & systèmes embarqués",
+      "category": "Réseaux & Sécurité",
+      "aliases": [
+        "iot & systèmes embarqués",
+        "iot",
+        "internet des objets",
+        "arduino",
+        "raspberry pi",
+        "raspberry",
+        "esp32",
+        "systèmes embarqués",
+        "mqtt",
+        "microcontrôleurs",
+        "stm32"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "machine_learning",
+      "canonical": "Machine Learning",
+      "category": "IA & Data",
+      "aliases": [
+        "machine learning",
+        "apprentissage automatique",
+        "apprentissage supervisé",
+        "apprentissage non supervisé",
+        "modèles prédictifs",
+        "modélisation prédictive",
+        "classification",
+        "régression",
+        "clustering",
+        "random forest",
+        "svm",
+        "arbres de décision",
+        "k-means",
+        "xgboost",
+        "feature engineering",
+        "mlops"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "deep_learning",
+      "canonical": "Deep Learning",
+      "category": "IA & Data",
+      "aliases": [
+        "deep learning",
+        "apprentissage profond",
+        "réseaux de neurones",
+        "cnn",
+        "rnn",
+        "lstm",
+        "transformers",
+        "réseaux de neurones convolutifs",
+        "gan",
+        "autoencodeurs"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "nlp",
+      "canonical": "Traitement du langage naturel",
+      "category": "IA & Data",
+      "aliases": [
+        "nlp",
+        "traitement du langage naturel",
+        "tal",
+        "traitement automatique des langues",
+        "text mining",
+        "fouille de textes",
+        "analyse de sentiments",
+        "analyse de sentiment",
+        "spacy",
+        "nltk",
+        "tokenisation",
+        "bert",
+        "word embeddings",
+        "embeddings"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "computer_vision",
+      "canonical": "Vision par ordinateur",
+      "category": "IA & Data",
+      "aliases": [
+        "vision par ordinateur",
+        "computer vision",
+        "traitement d'images",
+        "traitement d'image",
+        "traitement d'images numériques",
+        "détection d'objets",
+        "reconnaissance d'images",
+        "reconnaissance d'image",
+        "opencv",
+        "yolo",
+        "segmentation d'images"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "llm",
+      "canonical": "IA générative / LLM",
+      "category": "IA & Data",
+      "aliases": [
+        "ia générative / llm",
+        "llm",
+        "llms",
+        "ia générative",
+        "intelligence artificielle générative",
+        "grands modèles de langage",
+        "large language models",
+        "chatgpt",
+        "openai",
+        "gpt",
+        "langchain",
+        "rag",
+        "retrieval augmented generation",
+        "prompt engineering",
+        "ingénierie de prompts",
+        "agents ia",
+        "hugging face",
+        "huggingface",
+        "copilot",
+        "ollama"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "ia",
+      "canonical": "Intelligence artificielle",
+      "category": "IA & Data",
+      "aliases": [
+        "intelligence artificielle",
+        "ia",
+        "artificial intelligence",
+        "systèmes intelligents",
+        "agents intelligents",
+        "systèmes experts",
+        "algorithmes de recherche heuristique",
+        "recherche heuristique"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "pandas_numpy",
+      "canonical": "Pandas / NumPy",
+      "category": "IA & Data",
+      "aliases": [
+        "pandas / numpy",
+        "pandas",
+        "numpy",
+        "scipy",
+        "dataframes",
+        "dataframe",
+        "manipulation de données",
+        "data wrangling"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "scikit_learn",
+      "canonical": "scikit-learn",
+      "category": "IA & Data",
+      "aliases": [
+        "scikit-learn",
+        "scikit learn",
+        "sklearn"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "tensorflow_pytorch",
+      "canonical": "TensorFlow / PyTorch",
+      "category": "IA & Data",
+      "aliases": [
+        "tensorflow / pytorch",
+        "tensorflow",
+        "pytorch",
+        "keras",
+        "torch",
+        "tflite",
+        "onnx"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "data_analysis",
+      "canonical": "Analyse de données",
+      "category": "IA & Data",
+      "aliases": [
+        "analyse de données",
+        "analyse des données",
+        "data analysis",
+        "data analytics",
+        "analyse exploratoire",
+        "exploration de données",
+        "indicateurs de performance",
+        "kpi",
+        "kpis",
+        "reporting",
+        "rapports de données",
+        "tableaux de bord",
+        "tableau de bord",
+        "dashboards",
+        "dashboard"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "data_viz",
+      "canonical": "Visualisation de données",
+      "category": "IA & Data",
+      "aliases": [
+        "visualisation de données",
+        "data visualization",
+        "dataviz",
+        "data viz",
+        "matplotlib",
+        "seaborn",
+        "plotly",
+        "d3.js",
+        "d3",
+        "chart.js",
+        "chartjs",
+        "graphiques"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "power_bi",
+      "canonical": "Power BI",
+      "category": "IA & Data",
+      "aliases": [
+        "power bi",
+        "powerbi",
+        "dax",
+        "power query",
+        "power pivot"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "tableau",
+      "canonical": "Tableau",
+      "category": "IA & Data",
+      "aliases": [
+        "tableau software",
+        "tableau desktop",
+        "tableau public",
+        "looker",
+        "qlik",
+        "qlikview",
+        "qlik sense",
+        "metabase",
+        "superset"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "business_intelligence",
+      "canonical": "Business Intelligence",
+      "category": "IA & Data",
+      "aliases": [
+        "business intelligence",
+        "informatique décisionnelle",
+        "décisionnel",
+        "systèmes décisionnels",
+        "aide à la décision"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "statistiques",
+      "canonical": "Statistiques & probabilités",
+      "category": "IA & Data",
+      "aliases": [
+        "statistiques & probabilités",
+        "statistiques",
+        "statistique",
+        "probabilités",
+        "statistiques descriptives",
+        "statistiques inférentielles",
+        "tests d'hypothèses",
+        "analyse statistique",
+        "analyse statistiques",
+        "régression linéaire",
+        "lois de probabilité",
+        "échantillonnage",
+        "corrélation"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "big_data",
+      "canonical": "Big Data",
+      "category": "IA & Data",
+      "aliases": [
+        "big data",
+        "bigdata",
+        "données massives",
+        "hadoop",
+        "hdfs",
+        "spark",
+        "apache spark",
+        "pyspark",
+        "mapreduce",
+        "hive",
+        "databricks",
+        "hbase",
+        "data lake",
+        "datalake",
+        "lakehouse"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "data_mining",
+      "canonical": "Fouille de données",
+      "category": "IA & Data",
+      "aliases": [
+        "fouille de données",
+        "data mining",
+        "datamining",
+        "règles d'association",
+        "apriori",
+        "découverte de connaissances",
+        "kdd"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "jupyter",
+      "canonical": "Jupyter / Colab",
+      "category": "IA & Data",
+      "aliases": [
+        "jupyter / colab",
+        "jupyter",
+        "jupyter notebook",
+        "jupyter notebooks",
+        "notebooks",
+        "google colab",
+        "colab",
+        "jupyterlab",
+        "kaggle"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "data_engineering",
+      "canonical": "Data engineering",
+      "category": "IA & Data",
+      "aliases": [
+        "data engineering",
+        "data engineer",
+        "ingénierie des données",
+        "entrepôts et lacs de données",
+        "qualité des données",
+        "data quality",
+        "gouvernance des données",
+        "data governance",
+        "dbt",
+        "snowflake"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "rpa_automation",
+      "canonical": "Automatisation (RPA)",
+      "category": "IA & Data",
+      "aliases": [
+        "automatisation (rpa)",
+        "rpa",
+        "automatisation des processus",
+        "automatisation de processus",
+        "uipath",
+        "power automate",
+        "zapier",
+        "n8n",
+        "automatisation de tâches",
+        "web scraping",
+        "scraping",
+        "beautifulsoup",
+        "scrapy",
+        "selenium scraping"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "algorithmique",
+      "canonical": "Algorithmique",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "algorithmique",
+        "algorithmes",
+        "conception d'algorithmes",
+        "algorithmique avancée",
+        "pseudo-code",
+        "pseudo code",
+        "pseudocode",
+        "organigrammes",
+        "logique de programmation",
+        "résolution de problèmes algorithmiques",
+        "algorithmes de tri",
+        "tri rapide",
+        "tri fusion",
+        "tri à bulles",
+        "recherche dichotomique",
+        "algorithmes gloutons",
+        "programmation dynamique",
+        "diviser pour régner",
+        "backtracking"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "structures_donnees",
+      "canonical": "Structures de données",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "structures de données",
+        "structure de données",
+        "listes chaînées",
+        "liste chaînée",
+        "arbres binaires",
+        "arbres binaires de recherche",
+        "arbres avl",
+        "heap",
+        "tables de hachage",
+        "table de hachage",
+        "graphes",
+        "parcours de graphes",
+        "dijkstra",
+        "tas binaire",
+        "files de priorité",
+        "pile et file",
+        "piles et files",
+        "tableaux dynamiques",
+        "tableaux et listes"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "complexite",
+      "canonical": "Complexité algorithmique",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "complexité algorithmique",
+        "complexité",
+        "notation big o",
+        "big o",
+        "notation o",
+        "calculabilité",
+        "np-complétude",
+        "analyse de complexité",
+        "complexité temporelle",
+        "complexité spatiale"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "recursivite",
+      "canonical": "Récursivité",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "récursivité",
+        "récursif",
+        "fonctions récursives",
+        "algorithmes récursifs",
+        "récursion"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "poo",
+      "canonical": "Programmation orientée objet",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "programmation orientée objet",
+        "poo",
+        "oop",
+        "orienté objet",
+        "classes et objets",
+        "héritage",
+        "polymorphisme",
+        "encapsulation",
+        "classes abstraites",
+        "conception orientée objet",
+        "object-oriented",
+        "paradigme objet"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "programmation_fonctionnelle",
+      "canonical": "Programmation fonctionnelle",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "programmation fonctionnelle",
+        "fonctions pures",
+        "fonctions d'ordre supérieur",
+        "lambda",
+        "expressions lambda",
+        "map filter reduce",
+        "immutabilité",
+        "haskell",
+        "ocaml",
+        "clojure",
+        "erlang",
+        "elixir"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "programmation_concurrente",
+      "canonical": "Programmation concurrente & asynchrone",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "programmation concurrente & asynchrone",
+        "programmation concurrente",
+        "programmation parallèle",
+        "multithreading",
+        "multi-threading",
+        "threads",
+        "processus légers",
+        "programmation asynchrone",
+        "async await",
+        "async/await",
+        "concurrence",
+        "synchronisation",
+        "sémaphores",
+        "mutex",
+        "promesses",
+        "promises",
+        "callbacks",
+        "asyncio"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "design_patterns",
+      "canonical": "Design patterns",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "design patterns",
+        "design pattern",
+        "patrons de conception",
+        "patron de conception",
+        "singleton",
+        "factory",
+        "observer",
+        "strategy",
+        "décorateur",
+        "principes solid",
+        "solid",
+        "injection de dépendances",
+        "inversion de contrôle",
+        "gof"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "uml",
+      "canonical": "UML",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "uml",
+        "diagramme de classes",
+        "diagrammes de classes",
+        "diagramme de séquence",
+        "diagrammes de séquence",
+        "diagramme de cas d'utilisation",
+        "diagrammes de cas d'utilisation",
+        "cas d'utilisation",
+        "diagramme d'activité",
+        "diagramme d'etats",
+        "modélisation uml",
+        "modélisation objet",
+        "star uml",
+        "staruml",
+        "visual paradigm",
+        "plantuml",
+        "enterprise architect",
+        "bpmn",
+        "modélisation des processus",
+        "merise uml"
+      ],
+      "type": "method"
+    },
+    {
+      "id": "agile",
+      "canonical": "Méthodes agiles",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "agile",
+        "méthodes agiles",
+        "méthode agile",
+        "agilité",
+        "scrum",
+        "kanban",
+        "sprint",
+        "sprints",
+        "user stories",
+        "user story",
+        "backlog",
+        "product owner",
+        "scrum master",
+        "safe agile",
+        "extreme programming"
+      ],
+      "type": "method"
+    },
+    {
+      "id": "jira",
+      "canonical": "Jira / gestion de tâches",
+      "category": "Outils",
+      "aliases": [
+        "jira / gestion de tâches",
+        "jira",
+        "trello",
+        "asana",
+        "confluence",
+        "clickup",
+        "azure boards",
+        "redmine",
+        "taiga",
+        "gestion de tickets",
+        "gestion des tickets",
+        "tableau kanban",
+        "monday.com"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "tests_logiciels",
+      "canonical": "Tests logiciels",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "tests unitaires",
+        "test unitaire",
+        "tests d'intégration",
+        "tests fonctionnels",
+        "tests logiciels",
+        "test logiciel",
+        "tests automatisés",
+        "tests de non-régression",
+        "tdd",
+        "bdd",
+        "test driven development",
+        "junit",
+        "pytest",
+        "jest",
+        "mocha",
+        "phpunit",
+        "testng",
+        "mockito",
+        "cypress",
+        "playwright",
+        "vitest",
+        "couverture de code",
+        "assurance qualité",
+        "qa",
+        "plan de test",
+        "plans de test",
+        "cas de test",
+        "cas de tests",
+        "tests de performance",
+        "jmeter",
+        "tests de charge",
+        "test de charge",
+        "tests d'acceptation",
+        "tests e2e",
+        "tests end-to-end",
+        "tests de recette"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "selenium",
+      "canonical": "Selenium",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "selenium",
+        "selenium webdriver",
+        "katalon",
+        "appium",
+        "testcomplete",
+        "robot framework",
+        "cucumber",
+        "gherkin",
+        "postman tests",
+        "soapui"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "analyse_besoins",
+      "canonical": "Analyse des besoins & spécifications",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "analyse des besoins & spécifications",
+        "analyse des besoins",
+        "analyse de besoins",
+        "expression des besoins",
+        "recueil des besoins",
+        "cahier des charges",
+        "spécifications fonctionnelles",
+        "spécifications techniques",
+        "analyse fonctionnelle",
+        "analyse fonctionnelle et technique",
+        "documentation technique",
+        "rédaction de documentation",
+        "dossier de conception",
+        "étude de faisabilité",
+        "modélisation des besoins",
+        "analyse des exigences",
+        "gestion des exigences"
+      ],
+      "type": "method"
+    },
+    {
+      "id": "genie_logiciel",
+      "canonical": "Génie logiciel",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "génie logiciel",
+        "cycle de vie du logiciel",
+        "cycle de vie logiciel",
+        "cycle en v",
+        "modèle en cascade",
+        "modèle en spirale",
+        "processus unifié",
+        "rup",
+        "conception logicielle",
+        "développement logiciel",
+        "ingénierie logicielle",
+        "qualité logicielle",
+        "maintenance logicielle",
+        "software engineering",
+        "sdlc"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "architecture_logicielle",
+      "canonical": "Architecture logicielle",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "architecture logicielle",
+        "architecture applicative",
+        "architecture n-tiers",
+        "architecture n tiers",
+        "architecture trois tiers",
+        "architecture 3-tiers",
+        "architecture en couches",
+        "architecture hexagonale",
+        "clean architecture",
+        "domain driven design",
+        "ddd",
+        "architecture orientée services",
+        "soa",
+        "architecture event-driven",
+        "cqrs",
+        "event sourcing",
+        "conception d'architecture",
+        "monolithe",
+        "architecture client-serveur",
+        "architecture client serveur",
+        "client-serveur",
+        "client/serveur"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "clean_code",
+      "canonical": "Bonnes pratiques de code",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "bonnes pratiques de code",
+        "clean code",
+        "code propre",
+        "bonnes pratiques de développement",
+        "bonnes pratiques de codage",
+        "refactoring",
+        "refactorisation",
+        "revue de code",
+        "code review",
+        "code reviews",
+        "principes dry",
+        "normes de codage",
+        "qualité du code",
+        "linting",
+        "eslint",
+        "prettier",
+        "sonarqube",
+        "sonar",
+        "code maintenable",
+        "documentation du code"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "gestion_projet",
+      "canonical": "Gestion de projet",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "gestion de projet",
+        "gestion de projets",
+        "gestion des projets",
+        "chef de projet",
+        "pilotage de projet",
+        "diagramme de gantt",
+        "gantt",
+        "pert",
+        "wbs",
+        "pmp",
+        "prince2",
+        "suivi de projet",
+        "travail en équipe",
+        "gestion d'équipe",
+        "encadrement d'équipe",
+        "planification de projet"
+      ],
+      "type": "method"
+    },
+    {
+      "id": "api_doc",
+      "canonical": "Documentation d'API (Swagger/OpenAPI)",
+      "category": "Outils",
+      "aliases": [
+        "documentation d'api (swagger/openapi)",
+        "swagger",
+        "openapi",
+        "open api",
+        "swagger ui",
+        "redoc",
+        "documentation d'api",
+        "documentation api"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "java_core",
+      "canonical": "Java : exceptions, collections, flux",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "java : exceptions, collections, flux",
+        "collections java",
+        "généricité",
+        "génériques",
+        "gestion des exceptions",
+        "gestion d'exceptions",
+        "flux et fichiers",
+        "entrées/sorties",
+        "sérialisation",
+        "stream api",
+        "streams java",
+        "lambda java"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "compilation",
+      "canonical": "Compilation & théorie des langages",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "compilation & théorie des langages",
+        "compilation",
+        "compilateur",
+        "compilateurs",
+        "analyse lexicale",
+        "analyse syntaxique",
+        "analyse sémantique",
+        "grammaires",
+        "grammaires formelles",
+        "automates",
+        "automates finis",
+        "langages formels",
+        "théorie des langages",
+        "lex yacc",
+        "flex bison",
+        "antlr",
+        "expressions régulières",
+        "regex",
+        "machine de turing"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "logique_math",
+      "canonical": "Logique & mathématiques discrètes",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "logique & mathématiques discrètes",
+        "logique formelle",
+        "logique propositionnelle",
+        "logique des prédicats",
+        "algèbre de boole",
+        "mathématiques discrètes",
+        "théorie des graphes",
+        "théorie des ensembles",
+        "combinatoire",
+        "arithmétique",
+        "algèbre linéaire",
+        "matrices",
+        "analyse numérique",
+        "recherche opérationnelle",
+        "programmation linéaire"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "architecture_ordinateurs",
+      "canonical": "Architecture des ordinateurs",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "architecture des ordinateurs",
+        "architecture de l'ordinateur",
+        "architecture machine",
+        "circuits logiques",
+        "logique combinatoire",
+        "logique séquentielle",
+        "portes logiques",
+        "microprocesseur",
+        "microprocesseurs",
+        "mémoire cache",
+        "unité arithmétique et logique",
+        "représentation des nombres",
+        "codage binaire",
+        "systèmes de numération",
+        "hiérarchie mémoire",
+        "jeu d'instructions",
+        "pipeline processeur"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "python_tooling",
+      "canonical": "Écosystème Python (pip, venv…)",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "écosystème python (pip, venv…)",
+        "décorateurs python",
+        "générateurs python",
+        "list comprehension",
+        "compréhensions de listes",
+        "pep8",
+        "virtualenv",
+        "venv",
+        "pip",
+        "poetry",
+        "conda",
+        "environnements virtuels"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "jeux_graphique",
+      "canonical": "Développement de jeux & graphisme",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "développement de jeux & graphisme",
+        "développement de jeux",
+        "jeux vidéo",
+        "unity",
+        "unity3d",
+        "unreal engine",
+        "godot",
+        "opengl",
+        "directx",
+        "infographie",
+        "synthèse d'images",
+        "three.js",
+        "threejs",
+        "webgl",
+        "blender",
+        "réalité virtuelle",
+        "réalité augmentée",
+        "ar/vr"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "blockchain",
+      "canonical": "Blockchain",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "blockchain",
+        "chaîne de blocs",
+        "smart contracts",
+        "contrats intelligents",
+        "solidity",
+        "ethereum",
+        "bitcoin",
+        "web3",
+        "cryptomonnaies",
+        "crypto-monnaies",
+        "hyperledger"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "erp",
+      "canonical": "ERP & progiciels",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "erp & progiciels",
+        "erp",
+        "progiciel",
+        "progiciels",
+        "sap",
+        "odoo",
+        "dolibarr",
+        "openerp",
+        "sage 100",
+        "crm",
+        "salesforce",
+        "dynamics 365",
+        "gestion commerciale",
+        "logiciels de gestion",
+        "sage compta",
+        "ebp"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "sig",
+      "canonical": "SIG & cartographie",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "sig & cartographie",
+        "sig",
+        "système d'information géographique",
+        "systèmes d'information géographique",
+        "qgis",
+        "arcgis",
+        "cartographie",
+        "géomatique",
+        "leaflet",
+        "openstreetmap",
+        "mapbox",
+        "google maps api",
+        "géolocalisation",
+        "gps"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "si",
+      "canonical": "Systèmes d'information",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "système d'information",
+        "systèmes d'information",
+        "urbanisation des systèmes d'information",
+        "urbanisation des si",
+        "gouvernance des si",
+        "itil",
+        "cobit",
+        "togaf",
+        "dsi",
+        "audit des systèmes d'information",
+        "audit des si",
+        "schéma directeur",
+        "transformation digitale",
+        "digitalisation"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "support_it",
+      "canonical": "Support & maintenance informatique",
+      "category": "Génie logiciel & méthodes",
+      "aliases": [
+        "support & maintenance informatique",
+        "support informatique",
+        "support technique",
+        "support utilisateurs",
+        "helpdesk",
+        "help desk",
+        "service desk",
+        "maintenance informatique",
+        "dépannage",
+        "assistance utilisateurs",
+        "assistance aux utilisateurs",
+        "gestion de parc informatique",
+        "gestion de parc",
+        "glpi",
+        "ocs inventory",
+        "maintenance matérielle",
+        "hotline",
+        "gestion des incidents",
+        "ticketing"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "linux",
+      "canonical": "Linux",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "linux",
+        "ubuntu",
+        "debian",
+        "centos",
+        "red hat",
+        "redhat",
+        "rhel",
+        "fedora",
+        "rocky linux",
+        "alma linux",
+        "archlinux",
+        "distributions linux",
+        "systèmes linux",
+        "ligne de commande linux",
+        "terminal linux",
+        "lamp",
+        "lemp"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "unix",
+      "canonical": "Unix",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "unix",
+        "posix",
+        "commandes unix",
+        "système unix",
+        "solaris",
+        "aix",
+        "freebsd",
+        "bsd"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "windows_server",
+      "canonical": "Windows Server",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "windows server",
+        "windows 10",
+        "windows 11",
+        "windows",
+        "gpo",
+        "stratégies de groupe",
+        "wsus",
+        "iis windows",
+        "windows server 2019",
+        "windows server 2022",
+        "windows server 2016"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "active_directory",
+      "canonical": "Active Directory",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "active directory",
+        "annuaire ldap",
+        "ldap",
+        "openldap",
+        "ad ds",
+        "contrôleur de domaine",
+        "domaine windows",
+        "services d'annuaire"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "admin_systeme",
+      "canonical": "Administration système",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "administration système",
+        "administration des systèmes",
+        "administrateur système",
+        "sysadmin",
+        "admin système",
+        "gestion des serveurs",
+        "administration de serveurs",
+        "administration serveurs",
+        "exploitation informatique",
+        "exploitation des systèmes",
+        "administration unix",
+        "administration windows",
+        "administration linux",
+        "serveurs linux",
+        "serveurs windows",
+        "gestion des utilisateurs et des droits",
+        "gestion des droits",
+        "gestion des permissions"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "processus_os",
+      "canonical": "Gestion des processus & mémoire",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "gestion des processus & mémoire",
+        "gestion des processus",
+        "ordonnancement",
+        "ordonnancement des processus",
+        "gestion de la mémoire",
+        "mémoire virtuelle",
+        "pagination",
+        "segmentation mémoire",
+        "systèmes de fichiers",
+        "système de fichiers",
+        "appels système",
+        "kernel",
+        "interruptions",
+        "communication inter-processus",
+        "ipc",
+        "systèmes d'exploitation",
+        "système d'exploitation",
+        "noyau du système",
+        "noyau linux"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "sauvegarde",
+      "canonical": "Sauvegarde & continuité",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "sauvegarde & continuité",
+        "sauvegarde",
+        "sauvegardes",
+        "plan de reprise d'activité",
+        "pra",
+        "pca",
+        "plan de continuité",
+        "disaster recovery",
+        "raid",
+        "stockage",
+        "san",
+        "nas",
+        "bacula",
+        "veeam",
+        "backup",
+        "restauration"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "commandes_linux",
+      "canonical": "Scripts & automatisation système",
+      "category": "Systèmes d'exploitation",
+      "aliases": [
+        "scripts & automatisation système",
+        "cron",
+        "crontab",
+        "scripts d'automatisation",
+        "automatisation des tâches",
+        "systemd",
+        "scripts de déploiement",
+        "awk",
+        "sed",
+        "grep",
+        "ssh",
+        "scp",
+        "rsync",
+        "administration à distance",
+        "gestion des services"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "git",
+      "canonical": "Git",
+      "category": "Outils",
+      "aliases": [
+        "git",
+        "gestion de versions",
+        "gestion de version",
+        "versioning",
+        "contrôle de version",
+        "système de gestion de versions",
+        "git flow",
+        "gitflow",
+        "branches git",
+        "merge request",
+        "pull request",
+        "pull requests",
+        "rebase",
+        "cherry-pick",
+        "vcs",
+        "svn",
+        "subversion",
+        "mercurial"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "github",
+      "canonical": "GitHub",
+      "category": "Outils",
+      "aliases": [
+        "github",
+        "git hub",
+        "github pages",
+        "github copilot"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "gitlab",
+      "canonical": "GitLab",
+      "category": "Outils",
+      "aliases": [
+        "gitlab",
+        "git lab",
+        "bitbucket",
+        "gitea"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "postman",
+      "canonical": "Postman",
+      "category": "Outils",
+      "aliases": [
+        "postman",
+        "insomnia",
+        "thunder client",
+        "curl"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "figma",
+      "canonical": "Figma",
+      "category": "Outils",
+      "aliases": [
+        "figma",
+        "adobe xd",
+        "sketch",
+        "invision",
+        "zeplin",
+        "canva",
+        "balsamiq",
+        "axure",
+        "maquettes figma"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "adobe",
+      "canonical": "Suite Adobe",
+      "category": "Outils",
+      "aliases": [
+        "photoshop",
+        "illustrator",
+        "adobe photoshop",
+        "adobe illustrator",
+        "after effects",
+        "premiere pro",
+        "indesign",
+        "suite adobe",
+        "adobe creative cloud",
+        "lightroom"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "excel",
+      "canonical": "Excel",
+      "category": "Outils",
+      "aliases": [
+        "excel",
+        "microsoft excel",
+        "tableaux croisés dynamiques",
+        "tcd",
+        "formules excel",
+        "google sheets",
+        "tableur",
+        "feuilles de calcul"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ms_office",
+      "canonical": "Suite Office",
+      "category": "Outils",
+      "aliases": [
+        "pack office",
+        "microsoft office",
+        "office 365",
+        "microsoft 365",
+        "m365",
+        "powerpoint",
+        "outlook",
+        "suite office",
+        "bureautique",
+        "libreoffice",
+        "google workspace",
+        "gsuite",
+        "microsoft word",
+        "ms word",
+        "microsoft teams",
+        "ms teams"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "latex",
+      "canonical": "LaTeX",
+      "category": "Outils",
+      "aliases": [
+        "latex",
+        "overleaf",
+        "bibtex"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "ide",
+      "canonical": "Environnements de développement",
+      "category": "Outils",
+      "aliases": [
+        "environnements de développement",
+        "visual studio",
+        "vs code",
+        "vscode",
+        "visual studio code",
+        "intellij",
+        "intellij idea",
+        "pycharm",
+        "webstorm",
+        "eclipse",
+        "netbeans",
+        "phpstorm",
+        "code::blocks",
+        "codeblocks",
+        "dev-c++",
+        "devc++",
+        "sublime text",
+        "vim",
+        "emacs",
+        "jupyterlab ide",
+        "android studio ide"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "build_tools",
+      "canonical": "Outils de build",
+      "category": "Outils",
+      "aliases": [
+        "outils de build",
+        "maven",
+        "gradle",
+        "npm",
+        "yarn",
+        "pnpm",
+        "composer",
+        "cmake",
+        "makefile",
+        "nuget",
+        "pip install",
+        "packagistes",
+        "gestionnaire de paquets",
+        "gestionnaires de paquets"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "design_tools",
+      "canonical": "Outils de modélisation (draw.io, Looping…)",
+      "category": "Outils",
+      "aliases": [
+        "outils de modélisation (draw.io, looping…)",
+        "draw.io",
+        "drawio",
+        "diagrams.net",
+        "lucidchart",
+        "visio",
+        "microsoft visio",
+        "mermaid",
+        "power designer",
+        "powerdesigner",
+        "win'design",
+        "windesign",
+        "looping",
+        "jmerise",
+        "analyse si",
+        "mocodo",
+        "dbdesigner"
+      ],
+      "type": "technology"
+    },
+    {
+      "id": "anglais",
+      "canonical": "Anglais technique",
+      "category": "Outils",
+      "aliases": [
+        "anglais",
+        "anglais technique",
+        "english",
+        "bon niveau d'anglais",
+        "maîtrise de l'anglais",
+        "anglais courant",
+        "anglais professionnel",
+        "documentation en anglais",
+        "lire la documentation technique en anglais",
+        "toeic",
+        "toefl",
+        "ielts"
+      ],
+      "type": "concept"
+    },
+    {
+      "id": "db_tools",
+      "canonical": "Clients de bases de données",
+      "category": "Outils",
+      "aliases": [
+        "clients de bases de données",
+        "dbeaver",
+        "pgadmin",
+        "mysql workbench",
+        "datagrip",
+        "heidisql",
+        "navicat",
+        "sql developer",
+        "toad",
+        "mongodb compass",
+        "redis insight"
+      ],
+      "type": "technology"
+    }
+  ]
+}
